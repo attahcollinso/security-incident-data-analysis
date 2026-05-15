@@ -7,11 +7,12 @@ This project focuses on analyzing violent crime trends using real-world crime st
 The dataset used for this project is the "Crime in Context, 1975 - 2015" dataset obtained from Kaggle.com. It contains information about violent crimes, robberies, assaults, homicides, and population statistics across multiple jurisdictions in the United States from 1975 to 2015.
 
 Dataset Source:  
-[Kaggle.com  Datasets](https://www.kaggle.com/datasets/marshallproject/crime-rates)
+[Kaggle Datasets](https://www.kaggle.com/datasets/marshallproject/crime-rates)
 
 The purpose of writing this software was to learn how to use Python libraries such as Pandas and Matplotlib to clean, analyze, sort, aggregate, and visualize crime data. The project also helped me improve my understanding of trend analysis and data-driven decision-making.
 
-[Software Demo Video](https://youtu.be/x1icvQYPM9o)
+[Software Demo Video] https://byupw.zoom.us/rec/share/04LYnfO5SPW4yGvaWlMdrIUMCqlu7RNnBWsyoosotrH2AqG81ijAhVjIYcfnd3_Y.2cS_ztUKQbGwHmpJ 
+Passcode: .Lt03&BW
 
 # Data Analysis Results
 
